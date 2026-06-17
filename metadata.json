@@ -1,0 +1,6 @@
+{
+  "name": "ORGANIZA",
+  "description": "Sistema para cadastrar e gerenciar gastos, saídas e entradas financeiras com relatórios mensais detalhados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
